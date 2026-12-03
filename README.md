@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ángel Alegría Vidal 👋</h1>
+<h1 align="center">Hello! I'm Ángel Alegría Vidal 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=550&lines=Computer+Systems+Engineering+Student;Networking+%26+Cybersecurity+Enthusiast;Learning+Linux+and+Python+every+day;Math+%26+Physics+Enthusiast" alt="Typing SVG" />
